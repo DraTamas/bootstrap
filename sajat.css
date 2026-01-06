@@ -1,0 +1,10 @@
+header, main, footer, article, aside{
+
+}
+.container{
+    width: 45%;
+    margin: auto;
+}
+body{
+    background-image: url(hatter.jpg);
+}
